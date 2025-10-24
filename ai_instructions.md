@@ -38,6 +38,8 @@ During this Testathon, we’ll be showcasing:
 3. **Write simple automated test cases** using Playwright.  
 4. **Create separate, human-readable test case files** that QA can easily understand.  
 5. **Log defects** in the Excel file provided (on the sheet named ('Bug List')).
+6. **Record Unique XHR Requests** record api requests collections ready to be imported to postman.
+7. **Create dashboard page** Create sample dashboard page with charts with additional html file.
 
 ---
 
@@ -60,7 +62,7 @@ You can use **ExcelJS** to automate writing defects to this file.
 | **Severity** | Critical / Major / Minor |
 | **Other Details** | Additional notes or info |
 | **Workaround** | Temporary fix, if any |
-| **Artifacts (Screenshot / Logs)** | Path to screenshot or log file | you can use formula =HYPERLINK() for filepaths if you can
+| **Artifacts (Screenshot / Logs)** | Path to screenshot or log file
 
 ---
 
